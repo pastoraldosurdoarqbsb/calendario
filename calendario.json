@@ -1,0 +1,358 @@
+{
+ "ano": 2027,
+ "capa": {
+  "arquidiocese": "Arquidiocese de Brasília",
+  "titulo": "Pastoral do Surdo",
+  "tema": "Igreja Sinodal:\nComunhão, participação\ne responsabilidade",
+  "rotulo": "CALENDÁRIO PASTORAL DO SURDO"
+ },
+ "eventos": [
+  {
+   "id": "s001",
+   "texto": "Santa Maria, Mãe de Deus",
+   "ini": "2027-01-01",
+   "detalhe": "Solenidade de Santa Maria, Mãe de Deus | Confraternização Universal",
+   "fer": true,
+   "tipo": "feriado"
+  },
+  {
+   "id": "s002",
+   "texto": "Carnaval",
+   "ini": "2027-02-06",
+   "fim": "2027-02-09",
+   "fer": true,
+   "tipo": "feriado"
+  },
+  {
+   "id": "s003",
+   "texto": "Quarta-feira de Cinzas",
+   "ini": "2027-02-10",
+   "tipo": "geral"
+  },
+  {
+   "id": "s004",
+   "texto": "Domingo de Ramos",
+   "ini": "2027-03-21",
+   "detalhe": "Domingo de Ramos da Paixão do Senhor",
+   "tipo": "geral"
+  },
+  {
+   "id": "s005",
+   "texto": "Coleta: Campanha da Fraternidade",
+   "ini": "2027-03-21",
+   "detalhe": "Coleta Especial: Campanha da Fraternidade",
+   "tipo": "coleta"
+  },
+  {
+   "id": "s006",
+   "texto": "Sexta-feira da Paixão",
+   "ini": "2027-03-26",
+   "detalhe": "Sexta-feira da Paixão | Feriado",
+   "fer": true,
+   "tipo": "feriado"
+  },
+  {
+   "id": "s007",
+   "texto": "Coleta: Terra Santa",
+   "ini": "2027-03-26",
+   "detalhe": "Coleta Especial: Lugares Santos - Terra Santa",
+   "tipo": "coleta"
+  },
+  {
+   "id": "s008",
+   "texto": "Páscoa",
+   "ini": "2027-03-28",
+   "detalhe": "Páscoa do Senhor",
+   "tipo": "geral"
+  },
+  {
+   "id": "s010",
+   "texto": "Aniv. de Brasília",
+   "ini": "2027-04-21",
+   "detalhe": "Aniversário de Instalação da Arquidiocese e da cidade de Brasília - 67 anos",
+   "tipo": "feriado"
+  },
+  {
+   "id": "s011",
+   "texto": "Dia Nacional da Libras",
+   "ini": "2027-04-24",
+   "detalhe": "Dia Nacional da Língua Brasileira de Sinais (Libras)",
+   "tipo": "feriado"
+  },
+  {
+   "id": "s012",
+   "texto": "Dia do Trabalho",
+   "ini": "2027-05-01",
+   "fer": true,
+   "tipo": "feriado"
+  },
+  {
+   "id": "s013",
+   "texto": "Ascensão do Senhor",
+   "ini": "2027-05-09",
+   "tipo": "geral"
+  },
+  {
+   "id": "s014",
+   "texto": "Pentecostes",
+   "ini": "2027-05-16",
+   "detalhe": "Domingo de Pentecostes",
+   "tipo": "geral"
+  },
+  {
+   "id": "s015",
+   "texto": "Coleta: Óbolo de São Pedro",
+   "ini": "2027-06-27",
+   "detalhe": "Coleta Especial: Óbolo de São Pedro",
+   "tipo": "coleta"
+  },
+  {
+   "id": "s016",
+   "texto": "Coleta: Vocações",
+   "ini": "2027-08-01",
+   "detalhe": "Coleta Especial: Obra das Vocações Sacerdotais",
+   "tipo": "coleta"
+  },
+  {
+   "id": "s017",
+   "texto": "Independência do Brasil",
+   "ini": "2027-09-07",
+   "fer": true,
+   "tipo": "feriado"
+  },
+  {
+   "id": "s018",
+   "texto": "Coleta: Fundo de Comunhão",
+   "ini": "2027-09-12",
+   "detalhe": "Coleta Especial: Fundo de Comunhão e Partilha",
+   "tipo": "coleta"
+  },
+  {
+   "id": "s019",
+   "texto": "Dia Int. Línguas de Sinais",
+   "ini": "2027-09-23",
+   "detalhe": "Dia Internacional das Línguas de Sinais",
+   "tipo": "feriado"
+  },
+  {
+   "id": "s020",
+   "texto": "Dia Nacional dos Surdos",
+   "ini": "2027-09-26",
+   "tipo": "feriado"
+  },
+  {
+   "id": "s021",
+   "texto": "N. Sra. Aparecida",
+   "ini": "2027-10-12",
+   "detalhe": "Festa de Nossa Senhora Aparecida | Feriado",
+   "fer": true,
+   "tipo": "feriado"
+  },
+  {
+   "id": "s022",
+   "texto": "Coleta: Missões",
+   "ini": "2027-10-17",
+   "detalhe": "Coleta Especial: Pontifícias Obras Missionárias - Missões e Santa Infância",
+   "tipo": "coleta"
+  },
+  {
+   "id": "s023",
+   "texto": "Finados",
+   "ini": "2027-11-02",
+   "fer": true,
+   "tipo": "feriado"
+  },
+  {
+   "id": "s024",
+   "texto": "Proclamação da República",
+   "ini": "2027-11-15",
+   "fer": true,
+   "tipo": "feriado"
+  },
+  {
+   "id": "s025",
+   "texto": "Consciência Negra",
+   "ini": "2027-11-20",
+   "detalhe": "Dia Nacional da Consciência Negra",
+   "fer": true,
+   "tipo": "feriado"
+  },
+  {
+   "id": "s026",
+   "texto": "Dia do Evangélico",
+   "ini": "2027-11-30",
+   "detalhe": "Feriado Distrital - Dia do Evangélico",
+   "fer": true,
+   "tipo": "feriado"
+  },
+  {
+   "id": "s027",
+   "texto": "Coleta: Evangelização",
+   "ini": "2027-12-12",
+   "detalhe": "Coleta Especial: CNBB e Dioceses - Evangelização",
+   "tipo": "coleta"
+  },
+  {
+   "id": "s028",
+   "texto": "Natal",
+   "ini": "2027-12-25",
+   "detalhe": "Natal do Senhor",
+   "fer": true,
+   "tipo": "feriado"
+  },
+  {
+   "id": "s029",
+   "texto": "Piquenique",
+   "ini": "2027-01-16",
+   "detalhe": "Passeio / Piquenique",
+   "tipo": "festa"
+  },
+  {
+   "id": "s030",
+   "texto": "Reunião trimestral",
+   "mes": 1,
+   "detalhe": "1ª Reunião trimestral com os coordenadores paroquiais (presencial ou virtual, à noite)",
+   "horario": "À noite",
+   "local": "Presencial ou virtual",
+   "convidados": "Coordenadores paroquiais",
+   "tipo": "reuniao"
+  },
+  {
+   "id": "s031",
+   "texto": "1ª Reunião Coord.",
+   "ini": "2027-02-03",
+   "detalhe": "1ª Reunião da Coordenação",
+   "tipo": "reuniao"
+  },
+  {
+   "id": "s032",
+   "texto": "Formação CF",
+   "ini": "2027-02-17",
+   "detalhe": "Formação Arquidiocesana da Campanha da Fraternidade",
+   "confirmar": true,
+   "tipo": "formacao"
+  },
+  {
+   "id": "s033",
+   "texto": "Rebanhão",
+   "ini": "2027-02-07",
+   "fim": "2027-02-09",
+   "detalhe": "Rebanhão (07, 08 e 09/02)",
+   "confirmar": true,
+   "tipo": "retiro"
+  },
+  {
+   "id": "s034",
+   "texto": "Via-Sacra",
+   "ini": "2027-03-27",
+   "detalhe": "Via-Sacra dos Surdos",
+   "tipo": "missa"
+  },
+  {
+   "id": "s035",
+   "texto": "2ª Reunião Coord.",
+   "ini": "2027-04-07",
+   "detalhe": "2ª Reunião da Coordenação",
+   "tipo": "reuniao"
+  },
+  {
+   "id": "s036",
+   "texto": "Corpus Christi",
+   "ini": "2027-05-27",
+   "detalhe": "Corpus Christi",
+   "fer": true,
+   "tipo": "missa"
+  },
+  {
+   "id": "s037",
+   "texto": "Formação",
+   "ini": "2027-06-27",
+   "detalhe": "Formação (dia todo)",
+   "horario": "Dia todo",
+   "tipo": "formacao"
+  },
+  {
+   "id": "s038",
+   "texto": "Festa Junina",
+   "ini": "2027-07-10",
+   "detalhe": "Festa Junina",
+   "confirmar": true,
+   "tipo": "festa"
+  },
+  {
+   "id": "s039",
+   "texto": "3ª Reunião Coord.",
+   "ini": "2027-07-14",
+   "detalhe": "3ª Reunião da Coordenação",
+   "tipo": "reuniao"
+  },
+  {
+   "id": "s040",
+   "texto": "Hallel",
+   "ini": "2027-08-21",
+   "detalhe": "Hallel",
+   "tipo": "missa"
+  },
+  {
+   "id": "s041",
+   "texto": "Formação",
+   "ini": "2027-09-12",
+   "detalhe": "Formação (dia todo)",
+   "horario": "Dia todo",
+   "tipo": "formacao"
+  },
+  {
+   "id": "s042",
+   "texto": "Dia do Surdo",
+   "mes": 9,
+   "detalhe": "Dia do Surdo (setembro)",
+   "confirmar": true,
+   "tipo": "festa"
+  },
+  {
+   "id": "s043",
+   "texto": "Romaria",
+   "ini": "2027-09-25",
+   "detalhe": "Romaria a Aparecida",
+   "confirmar": true,
+   "tipo": "romaria"
+  },
+  {
+   "id": "s044",
+   "texto": "Reunião Extra Coord.",
+   "ini": "2027-10-02",
+   "detalhe": "Reunião Extra da Coordenação. Pautas: Missão nas Paróquias e Missa de Nossa Senhora Aparecida.",
+   "tipo": "reuniao"
+  },
+  {
+   "id": "s045",
+   "texto": "Missa da Padroeira",
+   "ini": "2027-10-12",
+   "detalhe": "Missa da Padroeira (Nossa Senhora Aparecida)",
+   "confirmar": true,
+   "tipo": "missa"
+  },
+  {
+   "id": "s046",
+   "texto": "Avaliação e planejamento",
+   "mes": 11,
+   "detalhe": "Reunião de avaliação e planejamento (novembro)",
+   "confirmar": true,
+   "tipo": "reuniao"
+  },
+  {
+   "id": "s047",
+   "texto": "Encerramento",
+   "ini": "2027-11-28",
+   "detalhe": "Encerramento das atividades e confraternização",
+   "tipo": "confraternizacao"
+  },
+  {
+   "id": "s048",
+   "texto": "ECC Surdos",
+   "mes": 12,
+   "detalhe": "ECC Surdos (Encontro de Casais com Cristo)",
+   "tipo": "retiro"
+  }
+ ]
+}
