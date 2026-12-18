@@ -8,197 +8,24 @@
  },
  "eventos": [
   {
-   "id": "s001",
-   "texto": "Santa Maria, Mãe de Deus",
-   "ini": "2027-01-01",
-   "detalhe": "Solenidade de Santa Maria, Mãe de Deus | Confraternização Universal",
-   "fer": true,
-   "tipo": "feriado"
-  },
-  {
-   "id": "s002",
-   "texto": "Carnaval",
-   "ini": "2027-02-06",
-   "fim": "2027-02-09",
-   "fer": true,
-   "tipo": "feriado"
-  },
-  {
-   "id": "s003",
-   "texto": "Quarta-feira de Cinzas",
-   "ini": "2027-02-10",
-   "tipo": "geral"
-  },
-  {
-   "id": "s004",
-   "texto": "Domingo de Ramos",
-   "ini": "2027-03-21",
-   "detalhe": "Domingo de Ramos da Paixão do Senhor",
-   "tipo": "geral"
-  },
-  {
-   "id": "s005",
-   "texto": "Coleta: Campanha da Fraternidade",
-   "ini": "2027-03-21",
-   "detalhe": "Coleta Especial: Campanha da Fraternidade",
-   "tipo": "coleta"
-  },
-  {
-   "id": "s006",
-   "texto": "Sexta-feira da Paixão",
-   "ini": "2027-03-26",
-   "detalhe": "Sexta-feira da Paixão | Feriado",
-   "fer": true,
-   "tipo": "feriado"
-  },
-  {
-   "id": "s007",
-   "texto": "Coleta: Terra Santa",
-   "ini": "2027-03-26",
-   "detalhe": "Coleta Especial: Lugares Santos - Terra Santa",
-   "tipo": "coleta"
-  },
-  {
-   "id": "s008",
-   "texto": "Páscoa",
-   "ini": "2027-03-28",
-   "detalhe": "Páscoa do Senhor",
-   "tipo": "geral"
-  },
-  {
-   "id": "s010",
-   "texto": "Aniv. de Brasília",
-   "ini": "2027-04-21",
-   "detalhe": "Aniversário de Instalação da Arquidiocese e da cidade de Brasília - 67 anos",
-   "tipo": "feriado"
-  },
-  {
    "id": "s011",
    "texto": "Dia Nacional da Libras",
    "ini": "2027-04-24",
    "detalhe": "Dia Nacional da Língua Brasileira de Sinais (Libras)",
-   "tipo": "feriado"
-  },
-  {
-   "id": "s012",
-   "texto": "Dia do Trabalho",
-   "ini": "2027-05-01",
-   "fer": true,
-   "tipo": "feriado"
-  },
-  {
-   "id": "s013",
-   "texto": "Ascensão do Senhor",
-   "ini": "2027-05-09",
-   "tipo": "geral"
-  },
-  {
-   "id": "s014",
-   "texto": "Pentecostes",
-   "ini": "2027-05-16",
-   "detalhe": "Domingo de Pentecostes",
-   "tipo": "geral"
-  },
-  {
-   "id": "s015",
-   "texto": "Coleta: Óbolo de São Pedro",
-   "ini": "2027-06-27",
-   "detalhe": "Coleta Especial: Óbolo de São Pedro",
-   "tipo": "coleta"
-  },
-  {
-   "id": "s016",
-   "texto": "Coleta: Vocações",
-   "ini": "2027-08-01",
-   "detalhe": "Coleta Especial: Obra das Vocações Sacerdotais",
-   "tipo": "coleta"
-  },
-  {
-   "id": "s017",
-   "texto": "Independência do Brasil",
-   "ini": "2027-09-07",
-   "fer": true,
-   "tipo": "feriado"
-  },
-  {
-   "id": "s018",
-   "texto": "Coleta: Fundo de Comunhão",
-   "ini": "2027-09-12",
-   "detalhe": "Coleta Especial: Fundo de Comunhão e Partilha",
-   "tipo": "coleta"
+   "tipo": "data"
   },
   {
    "id": "s019",
    "texto": "Dia Int. Línguas de Sinais",
    "ini": "2027-09-23",
    "detalhe": "Dia Internacional das Línguas de Sinais",
-   "tipo": "feriado"
+   "tipo": "data"
   },
   {
    "id": "s020",
    "texto": "Dia Nacional dos Surdos",
    "ini": "2027-09-26",
-   "tipo": "feriado"
-  },
-  {
-   "id": "s021",
-   "texto": "N. Sra. Aparecida",
-   "ini": "2027-10-12",
-   "detalhe": "Festa de Nossa Senhora Aparecida | Feriado",
-   "fer": true,
-   "tipo": "feriado"
-  },
-  {
-   "id": "s022",
-   "texto": "Coleta: Missões",
-   "ini": "2027-10-17",
-   "detalhe": "Coleta Especial: Pontifícias Obras Missionárias - Missões e Santa Infância",
-   "tipo": "coleta"
-  },
-  {
-   "id": "s023",
-   "texto": "Finados",
-   "ini": "2027-11-02",
-   "fer": true,
-   "tipo": "feriado"
-  },
-  {
-   "id": "s024",
-   "texto": "Proclamação da República",
-   "ini": "2027-11-15",
-   "fer": true,
-   "tipo": "feriado"
-  },
-  {
-   "id": "s025",
-   "texto": "Consciência Negra",
-   "ini": "2027-11-20",
-   "detalhe": "Dia Nacional da Consciência Negra",
-   "fer": true,
-   "tipo": "feriado"
-  },
-  {
-   "id": "s026",
-   "texto": "Dia do Evangélico",
-   "ini": "2027-11-30",
-   "detalhe": "Feriado Distrital - Dia do Evangélico",
-   "fer": true,
-   "tipo": "feriado"
-  },
-  {
-   "id": "s027",
-   "texto": "Coleta: Evangelização",
-   "ini": "2027-12-12",
-   "detalhe": "Coleta Especial: CNBB e Dioceses - Evangelização",
-   "tipo": "coleta"
-  },
-  {
-   "id": "s028",
-   "texto": "Natal",
-   "ini": "2027-12-25",
-   "detalhe": "Natal do Senhor",
-   "fer": true,
-   "tipo": "feriado"
+   "tipo": "data"
   },
   {
    "id": "s029",

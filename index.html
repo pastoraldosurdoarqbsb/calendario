@@ -9,7 +9,7 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Calendário 2027 – Pastoral do Surdo de Brasília">
 <meta property="og:description" content="Atividades da Pastoral do Surdo de Brasília em 2027: reuniões, formações, celebrações e encontros.">
-<meta property="og:image" content="https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/og.png">
+<meta property="og:image" content="https://pastoraldosurdoarqbsb.github.io/calendario/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -102,10 +102,9 @@ html[data-tema="contraste"] .ic{stroke-width:2.2}
 .capa-in{position:relative;z-index:1;flex:1;min-width:0;max-width:1280px;margin:0 auto;display:flex;flex-direction:column;justify-content:space-between;gap:clamp(8px,1.8vh,22px);
   padding-block:clamp(12px,2.6vh,36px);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .topo{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
-.marca{font:500 .8rem var(--font);letter-spacing:.14em;text-transform:uppercase}
-.marca b{display:block;font:600 1.35rem var(--font);letter-spacing:.06em}
+.logo-arq{display:block;height:clamp(52px,9vh,84px);width:auto;background:#fff;border-radius:10px;padding:5px;box-shadow:0 2px 0 rgb(0 0 0 / .12)}
+.logo-ps{display:block;height:clamp(84px,min(19vh,30vw),240px);width:auto;max-width:100%}
 .miolo{display:flex;flex-direction:column;align-items:flex-end;gap:clamp(4px,1.2vh,14px);text-align:right}
-.capa h1{margin:0;font:italic 600 clamp(1.5rem,min(4.4vw,5.6vh),3rem)/1.1 var(--font);text-wrap:balance}
 .capa .tema{margin:0;font:italic 400 clamp(1.05rem,min(3.2vw,4vh),2.1rem)/1.15 var(--font);white-space:pre-line;text-wrap:balance}
 .capa .fio{width:min(240px,50%);height:2px;background:var(--cover-line);border:0;margin:2px 0}
 .capa .rotulo{font:600 clamp(.95rem,min(2.4vw,3.4vh),1.7rem) var(--font-c);letter-spacing:.03em}
@@ -122,7 +121,8 @@ html[data-tema="contraste"] .ic{stroke-width:2.2}
 .mes-btn{border:0;border-radius:8px;background:#ffffff;color:#2d5072;min-height:clamp(38px,6.4vh,58px);padding:6px 8px;font:600 clamp(.85rem,1.5vw,1.1rem) var(--font-c);letter-spacing:.03em;text-transform:uppercase;box-shadow:0 2px 0 rgb(0 0 0 / .12)}
 .mes-btn:hover{background:#2d5072;color:#fffdf7}
 .mes-btn:focus-visible{outline-color:#fff}
-.acoes{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.acoes{display:flex;gap:8px;justify-content:flex-end}
+.acoes .btn{flex:1 1 0;max-width:15rem;font-size:.85rem;padding:.4rem .6rem;min-height:2.4rem}
 .capa .btn{background:#fff;color:#2d5072;border-color:#fff}
 .capa .btn.zap{background:var(--zap);border-color:#fff;color:#fff}
 .rodape{display:flex;justify-content:space-between;align-items:center;color:inherit}
@@ -202,10 +202,6 @@ div.dia{cursor:default}
 .item h4 .ic{margin-top:.05em;font-size:1.2em}
 .item .meta{font-size:.88rem;color:var(--soft);display:flex;flex-wrap:wrap;gap:.1rem .9rem}
 .item .meta span{display:inline-flex;gap:.35em;align-items:center}
-.item.geral{background:transparent;border-style:dashed}
-.item.geral h4{font-weight:600;font-size:.95rem}
-.item.geral .dt{background:transparent;color:var(--ink);border-right:1px dashed var(--line)}
-.item.geral .dt.fer{background:transparent;color:var(--red)}
 .selo{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:1px 9px;font:600 .68rem var(--font);letter-spacing:.05em;text-transform:uppercase;color:var(--soft);white-space:nowrap}
 .selo.cart{background:var(--gold);color:var(--on-gold);border-color:var(--gold)}
 
@@ -321,9 +317,7 @@ body.com-ed{padding-bottom:4.6rem}
 <symbol id="i-romaria" viewBox="0 0 24 24"><path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11z"/><circle cx="12" cy="10" r="2"/></symbol>
 <symbol id="i-festa" viewBox="0 0 24 24"><path d="M12 3c3.3 0 6 2.7 6 6.2 0 3.6-3 6.3-6 7.3-3-1-6-3.7-6-7.3C6 5.7 8.7 3 12 3z"/><path d="M12 16.5 10.8 19h2.4z"/><path d="M12 19c0 1-1 1.5-1 3"/></symbol>
 <symbol id="i-confraternizacao" viewBox="0 0 24 24"><path d="M12 20s-8-5-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15 12 20 12 20z"/></symbol>
-<symbol id="i-feriado" viewBox="0 0 24 24"><path d="M5 21V4"/><path d="M5 4h12l-2 4 2 4H5"/></symbol>
-<symbol id="i-coleta" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10"/><path d="M9.5 9.5c0-1 1-1.5 2.5-1.5s2.5.7 2.5 1.7c0 2.3-5 1.2-5 3.6 0 1 1 1.7 2.5 1.7s2.5-.6 2.5-1.5"/></symbol>
-<symbol id="i-geral" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/><path d="m9 15.5 2 2 4-4"/></symbol>
+<symbol id="i-data" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/><path d="m9 15.5 2 2 4-4"/></symbol>
 <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
 <symbol id="i-esq" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
 <symbol id="i-dir" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
@@ -351,11 +345,12 @@ body.com-ed{padding-bottom:4.6rem}
 <section class="capa" id="vistaCapa">
   <div class="capa-in">
     <div class="topo">
-      <div class="marca"><span id="cArq">Arquidiocese de</span><b id="cArq2">Brasília</b></div>
+      <img class="logo-arq" src="img/logo-arquidiocese.png" alt="Arquidiocese de Brasília" width="355" height="400">
       <div class="ferr" data-ferr></div>
     </div>
     <div class="miolo">
-      <h1 id="cTitulo"></h1>
+      <h1 class="sr" id="cTitulo"></h1>
+      <img class="logo-ps" src="img/logo-psarq-branca.svg" alt="Pastoral do Surdo – Arquidiocese de Brasília">
       <p class="tema" id="cTema"></p>
       <hr class="fio">
       <div class="rotulo" id="cRotulo"></div>
@@ -391,7 +386,6 @@ body.com-ed{padding-bottom:4.6rem}
         <button type="button" id="modoLista" aria-pressed="false"><svg class="ic"><use href="#i-lista"/></svg>Lista</button>
         <button type="button" id="modoGrade" aria-pressed="false"><svg class="ic"><use href="#i-grade"/></svg>Grade</button>
       </div>
-      <button class="sw" id="swGerais" type="button" role="switch" aria-checked="true" hidden><i></i><span>Mostrar datas gerais</span></button>
     </div>
     <div id="blocoGrade">
       <div class="adefinir" id="adefinir" hidden></div>
@@ -428,12 +422,11 @@ var MESES=['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto
 var SLUGS=['janeiro','fevereiro','marco','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
 var DIAS=['Domingo','Segunda-feira','Terça-feira','Quarta-feira','Quinta-feira','Sexta-feira','Sábado'];
 var CURTOS=['DOM','SEG','TER','QUA','QUI','SEX','SÁB'];
-var TIPOS={reuniao:'Reunião e coordenação',formacao:'Formação',missa:'Missa e celebração',retiro:'Retiro e encontro',romaria:'Romaria',festa:'Passeio e festa',confraternizacao:'Confraternização',feriado:'Feriado e data comemorativa',coleta:'Coleta',geral:'Data geral'};
-var GERAIS=['feriado','coleta','geral'];
+var TIPOS={reuniao:'Reunião e coordenação',formacao:'Formação',missa:'Missa e celebração',retiro:'Retiro e encontro',romaria:'Romaria',festa:'Passeio e festa',confraternizacao:'Confraternização',data:'Data comemorativa'};
 var TEMAS=['claro','escuro','contraste'], TEMA_ROT={claro:'Claro',escuro:'Escuro',contraste:'Contraste'};
 
 var data={ano:2027,capa:{},eventos:[]}, mes=0, vista='capa', ctx=null, editando=false, sugestoes=[], sugsAbertas=0;
-var modo=null, gerais=true, previa={}, subindo=0, ultimoFoco=null, adiado=null;
+var modo=null, previa={}, subindo=0, ultimoFoco=null, adiado=null;
 
 function $(s){return document.querySelector(s)}
 function h(tag,attrs){
@@ -452,8 +445,13 @@ function pad(n){return (n<10?'0':'')+n}
 function iso(y,m,d){return y+'-'+pad(m+1)+'-'+pad(d)}
 function dm(s){return s.slice(8,10)+'/'+s.slice(5,7)}
 function fim(e){return e.fim||e.ini}
-function tipoDe(e){return TIPOS[e.tipo]?e.tipo:'geral'}
-function ehGeral(e){return GERAIS.indexOf(tipoDe(e))>=0}
+function tipoDe(e){return TIPOS[e.tipo]?e.tipo:'data'}
+/* só atividades da Pastoral: tira feriados, coletas e datas gerais (inclusive os que ainda estiverem na planilha) */
+var DATAS_SURDO={s011:1,s019:1,s020:1};
+function filtrar(lista){
+  return (lista||[]).map(function(e){if(DATAS_SURDO[e.id]&&(e.tipo==='feriado'||!e.tipo))e.tipo='data';return e})
+    .filter(function(e){return e.tipo!=='feriado'&&e.tipo!=='coleta'&&e.tipo!=='geral'});
+}
 function cmpTexto(a,b){return a.texto.localeCompare(b.texto,'pt')}
 function porData(a,b){return a.ini<b.ini?-1:a.ini>b.ini?1:cmpTexto(a,b)}
 function eventosDoDia(s){return data.eventos.filter(function(e){return e.ini&&e.ini<=s&&fim(e)>=s}).sort(cmpTexto)}
@@ -517,7 +515,7 @@ function guardarCache(){try{localStorage.setItem('cal-cache',JSON.stringify(data
 /* ---------- próximo evento ---------- */
 function proximo(){
   var hj=hojeStr();
-  var c=data.eventos.filter(function(e){return e.ini&&!ehGeral(e)&&fim(e)>=hj}).sort(porData);
+  var c=data.eventos.filter(function(e){return e.ini&&fim(e)>=hj}).sort(porData);
   return c[0]||null;
 }
 function faltaTxt(e){
@@ -546,9 +544,6 @@ function rotuloLongo(e){
 /* ---------- capa ---------- */
 function renderCapa(){
   var c=data.capa||{};
-  var arq=(c.arquidiocese||'Arquidiocese de Brasília').split(' de ');
-  $('#cArq').textContent=arq.length>1?arq[0]+' de':arq[0];
-  $('#cArq2').textContent=arq.length>1?arq.slice(1).join(' de '):'';
   $('#cTitulo').textContent=c.titulo||''; $('#cTema').textContent=c.tema||''; $('#cRotulo').textContent=c.rotulo||''; $('#cAno').textContent=String(data.ano);
   var n=$('#mesesCapa'); n.replaceChildren();
   MESES.forEach(function(m,i){n.append(h('button',{class:'mes-btn',type:'button',text:m,onclick:function(){ir(SLUGS[i])}}))});
@@ -583,7 +578,6 @@ function renderMes(){
   $('#mesNome').textContent=MESES[mes]; $('#anoNum').textContent=String(ano);
   $('#btnAnt').disabled=mes===0; $('#btnProx').disabled=mes===11;
   $('#modoLista').setAttribute('aria-pressed',String(m==='lista')); $('#modoGrade').setAttribute('aria-pressed',String(m==='grade'));
-  var sw=$('#swGerais'); sw.hidden=m!=='lista'; sw.setAttribute('aria-checked',String(gerais));
   $('#blocoGrade').hidden=m!=='grade'; $('#blocoLista').hidden=m!=='lista';
   desenharProx($('#proxMes'));
   if(m==='grade')renderGrade(); else renderLista();
@@ -644,7 +638,7 @@ function itemLista(e){
   var extra=[];
   if(e.confirmar)extra.push(h('span',{class:'selo',text:'a confirmar'}));
   if(e.imagens&&e.imagens.length)extra.push(h('span',{class:'selo cart'},'cartaz'));
-  return h('button',{class:'item'+(ehGeral(e)?' geral':''),type:'button','data-id':e.id},dt,
+  return h('button',{class:'item',type:'button','data-id':e.id},dt,
     h('span',{class:'co'},h('h4',null,ic(tipoDe(e)),h('span',{text:e.texto})),
       meta.length?h('span',{class:'meta'},meta):null,
       extra.length?h('span',{class:'meta'},extra):null));
@@ -655,7 +649,6 @@ function renderLista(){
   var ini=iso(ano,mes,1), fimM=iso(ano,mes,total);
   var ds=data.eventos.filter(function(e){return e.ini&&e.ini<=fimM&&fim(e)>=ini}).sort(porData);
   var sd=semData(mes);
-  if(!gerais){ds=ds.filter(function(e){return !ehGeral(e)});sd=sd.filter(function(e){return !ehGeral(e)})}
   if(!ds.length&&!sd.length)box.append(h('p',{class:'vazio',text:'Nenhum evento neste mês.'}));
   ds.forEach(function(e){box.append(itemLista(e))});
   if(sd.length){box.append(h('p',{class:'sub',text:'Dia ainda não definido'}));sd.forEach(function(e){box.append(itemLista(e))})}
@@ -705,7 +698,7 @@ function jDia(j){
   var evs=ctx.ids.map(achar).filter(Boolean);
   j.append(cab(dataLonga(ctx.dia)),h('div',{class:'corpo'},
     h('div',{class:'cartoes'},evs.map(function(e){
-      return h('button',{class:'item'+(ehGeral(e)?' geral':''),type:'button',onclick:function(){abrirJ({modo:'evento',id:e.id,voltarDia:ctx.dia,ids:ctx.ids})}},
+      return h('button',{class:'item',type:'button',onclick:function(){abrirJ({modo:'evento',id:e.id,voltarDia:ctx.dia,ids:ctx.ids})}},
         h('span',{class:'co'},h('h4',null,ic(tipoDe(e)),h('span',{text:e.texto})),
           (e.horario||e.hora||e.local)?h('span',{class:'meta'},e.horario||e.hora?h('span',null,ic('relogio'),e.horario||e.hora):null,e.local?h('span',null,ic('local'),e.local):null):null,
           h('span',{class:'meta'},e.confirmar?h('span',{class:'selo',text:'a confirmar'}):null,e.imagens&&e.imagens.length?h('span',{class:'selo cart',text:'cartaz'}):null)));
@@ -931,7 +924,7 @@ function atualizarSugestoes(){
 }
 function recarregarDados(){
   if(!CFG.apiUrl)return Promise.resolve();
-  return lerApi().then(function(r){if(r&&r.ok&&Array.isArray(r.eventos)){data.eventos=r.eventos;guardarCache();renderTudo()}}).catch(function(){});
+  return lerApi().then(function(r){if(r&&r.ok&&Array.isArray(r.eventos)){data.eventos=filtrar(r.eventos);guardarCache();renderTudo()}}).catch(function(){});
 }
 
 /* formulário do evento */
@@ -942,7 +935,7 @@ function jForm(j){
   function ct(id,rot,val,max,ph){var i=h('input',{id:id,type:'text',maxlength:max,placeholder:ph}); i.value=val||''; return h('div',{class:'campo'},h('label',{class:'rot',for:id,text:rot}),i)}
   var det=h('textarea',{id:'f-detalhe',rows:'3',maxlength:'400',placeholder:'Ex.: Formação com a coordenação, com almoço partilhado'}); det.value=e.detalhe||'';
   var tipoSel=h('select',{id:'f-tipo'},Object.keys(TIPOS).map(function(k){var o=h('option',{value:k,text:TIPOS[k]});if(tipoDe(e)===k&&(e.tipo||ctx.novo))o.selected=true;return o}));
-  if(!e.tipo&&!ctx.novo)tipoSel.value='geral';
+  if(!e.tipo&&!ctx.novo)tipoSel.value='data';
   var ini=h('input',{id:'f-ini',type:'date',min:ano+'-01-01',max:ano+'-12-31'}); ini.value=e.ini||'';
   var fm=h('input',{id:'f-fim',type:'date',min:ano+'-01-01',max:ano+'-12-31'}); fm.value=e.fim||'';
   var hora=h('input',{id:'f-hora',type:'time'}); hora.value=e.hora||'';
@@ -1147,7 +1140,6 @@ function ligar(){
   $('#btnProx').addEventListener('click',function(){if(mes<11)ir(SLUGS[mes+1])});
   $('#modoLista').addEventListener('click',function(){setModo('lista')});
   $('#modoGrade').addEventListener('click',function(){setModo('grade')});
-  $('#swGerais').addEventListener('click',function(){gerais=!gerais;guardar('cal-gerais',gerais?'1':'0');renderMes()});
   $('#btnSugerirCapa').addEventListener('click',function(){abrirJ({modo:'sugerir'})});
   function pedirLogin(){abrirJ({modo:'login'})}
   $('#btnEditarCapa').addEventListener('click',pedirLogin);
@@ -1178,12 +1170,11 @@ function ligar(){
 }
 
 function iniciar(){
-  gerais=ler('cal-gerais')!=='0';
   ligar(); desenharFerr();
   lerSnapshot().then(function(d){
-    data=d;
+    data=d; data.eventos=filtrar(data.eventos);
     if(CFG.apiUrl){
-      try{var c=JSON.parse(ler('cal-cache')||'null'); if(Array.isArray(c))data.eventos=c}catch(e){}
+      try{var c=JSON.parse(ler('cal-cache')||'null'); if(Array.isArray(c))data.eventos=filtrar(c)}catch(e){}
     }
     rotear();
     if(CFG.apiUrl)recarregarDados();
