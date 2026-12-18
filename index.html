@@ -102,7 +102,7 @@ html[data-tema="contraste"] .ic{stroke-width:2.2}
 .capa-in{position:relative;z-index:1;flex:1;min-width:0;max-width:1280px;margin:0 auto;display:flex;flex-direction:column;justify-content:space-between;gap:clamp(8px,1.8vh,22px);
   padding-block:clamp(12px,2.6vh,36px);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .topo{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
-.logo-arq{display:block;height:clamp(52px,9vh,84px);width:auto;background:#fff;border-radius:10px;padding:5px;box-shadow:0 2px 0 rgb(0 0 0 / .12)}
+.logo-arq{display:block;height:clamp(57px,9.9vh,92px);width:auto}
 .logo-ps{display:block;height:clamp(84px,min(19vh,30vw),240px);width:auto;max-width:100%}
 .miolo{display:flex;flex-direction:column;align-items:flex-end;gap:clamp(4px,1.2vh,14px);text-align:right}
 .capa .tema{margin:0;font:italic 400 clamp(1.05rem,min(3.2vw,4vh),2.1rem)/1.15 var(--font);white-space:pre-line;text-wrap:balance}
@@ -126,7 +126,7 @@ html[data-tema="contraste"] .ic{stroke-width:2.2}
 .capa .btn{background:#fff;color:#2d5072;border-color:#fff}
 .capa .btn.zap{background:var(--zap);border-color:#fff;color:#fff}
 .rodape{display:flex;justify-content:space-between;align-items:center;color:inherit}
-.ano27{position:absolute;right:-.03em;bottom:-.22em;font:800 clamp(120px,24vw,300px)/1 var(--font);color:var(--cover-soft);opacity:.28;pointer-events:none;z-index:0}
+.ano27{position:absolute;left:50%;top:32%;transform:translate(-50%,-50%);font:800 clamp(5rem,min(34vw,42vh),20rem)/1 var(--font);color:var(--cover-soft);opacity:.16;pointer-events:none;z-index:0;white-space:nowrap}
 
 /* mês */
 .wrap{max-width:1280px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:14px 40px;min-height:100dvh}
@@ -299,6 +299,7 @@ body.com-ed{padding-bottom:4.6rem}
   .prox{padding:.5rem .7rem}
   .capa .prox{align-self:stretch;max-width:none}
 }
+@media (max-width:700px){.ano27{left:36%}}
 @media (max-width:460px){.fb .lb{display:none}}
 @media (max-height:620px){.capa .tema{display:none}}
 @media (prefers-reduced-motion:no-preference){
