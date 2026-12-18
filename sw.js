@@ -1,5 +1,5 @@
 /* Guarda o site no aparelho para abrir rápido e funcionar sem internet. */
-var V='psb-cal-v3';
+var V='psb-cal-v4';
 var BASE=['./','index.html','config.js','calendario.json','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','img/logo-psarq-branca.svg','img/logo-arquidiocese.png'];
 self.addEventListener('install',function(e){
   e.waitUntil(caches.open(V).then(function(c){return c.addAll(BASE)}).then(function(){return self.skipWaiting()}));
