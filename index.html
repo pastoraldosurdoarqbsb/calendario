@@ -103,7 +103,7 @@ html[data-tema="contraste"] .ic{stroke-width:2.2}
   padding-block:clamp(12px,2.6vh,36px);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .topo{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
 .logo-arq{display:block;height:clamp(57px,9.9vh,92px);width:auto}
-.logo-ps{display:block;height:clamp(84px,min(19vh,30vw),240px);width:auto;max-width:100%}
+.logo-ps{display:block;height:clamp(80px,min(16.5vh,30vw),240px);width:auto;max-width:100%}
 .miolo{display:flex;flex-direction:column;align-items:flex-end;gap:clamp(4px,1.2vh,14px);text-align:right}
 .capa .tema{margin:0;font:italic 400 clamp(1.05rem,min(3.2vw,4vh),2.1rem)/1.15 var(--font);white-space:pre-line;text-wrap:balance}
 .capa .fio{width:min(240px,50%);height:2px;background:var(--cover-line);border:0;margin:2px 0}
@@ -287,6 +287,60 @@ body.com-ed{padding-bottom:4.6rem}
 .cartaz .btn{background:#fff;color:#2d5072;border-color:#fff}
 .cartaz .btn.sec{background:transparent;color:#fff;border-color:#ffffffcc}
 
+
+/* origem do evento, próximos, selos */
+:root{--arq:#d4e7f7;--arq-b:#5b9bd5}
+html[data-tema="escuro"]{--arq:#24384d;--arq-b:#6aa6d6}
+html[data-tema="contraste"]{--arq:#cfe4ff;--arq-b:#00235a}
+.dia:not(.tem){background:color-mix(in srgb,var(--bg) 55%,var(--cell))}
+.dia:not(.tem) .n{opacity:.5}
+.dia.tem.arq{background:var(--arq)}
+.dia.tem.arq.clic:hover{background:color-mix(in srgb,var(--arq-b) 35%,var(--arq))}
+.item.arq{background:var(--arq)}
+.item.par{background:color-mix(in srgb,var(--gold) 18%,var(--card))}
+.item.arq:hover,.item.par:hover{filter:brightness(.96)}
+.legenda{display:flex;gap:16px;flex-wrap:wrap;font-size:.85rem;color:var(--soft);margin:-2px 0 12px}
+.legenda i{display:inline-block;width:1.05rem;height:1.05rem;border-radius:4px;border:1px solid var(--line);vertical-align:-.2em;margin-right:.4em}
+.prox-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;min-width:0}
+.prox-grid.um{grid-template-columns:1fr;max-width:380px}
+@media (min-width:901px){.capa .meses-capa{grid-template-columns:repeat(6,minmax(0,1fr))}.capa .prox-grid{max-width:760px;margin-left:auto}.capa .prox-grid.um{max-width:380px}}
+.pc{text-align:left;border:1.5px solid var(--line);border-left-width:7px;border-radius:12px;background:var(--card);color:var(--ink);padding:.5rem .7rem;display:flex;flex-direction:column;gap:.12rem;min-width:0}
+.pc:hover{background:var(--cell)}
+.pc.arq{border-left-color:var(--arq-b)}
+.pc.par{border-left-color:var(--gold)}
+.pc small{font:600 .64rem var(--font);letter-spacing:.07em;text-transform:uppercase;color:var(--soft);display:flex;gap:.4em;align-items:center}
+.pc strong{font:700 .98rem/1.2 var(--font);color:var(--title);overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pc .q{font-size:.8rem}
+.pc .f{font:700 .8rem var(--font);color:var(--title)}
+#vistaMes .prox-grid{margin-bottom:6px}
+.selo.cancel{background:var(--red);color:#fff;border-color:var(--red)}
+.selo.novo{background:var(--navy);color:var(--on-navy);border-color:var(--navy)}
+.tachado{text-decoration:line-through;opacity:.8}
+.evt.grande h4{font-size:1.5rem}
+.evt.grande .quando{font-size:1.1rem;color:var(--ink);font-weight:600}
+.evt.grande .info{font-size:1.15rem}
+.evt .meta{display:flex;gap:6px;flex-wrap:wrap}
+.desc{margin:0;color:var(--soft);font-size:.92rem;border-top:1px solid var(--line);padding-top:.6rem;overflow-wrap:anywhere}
+.tam{display:flex;align-items:center;gap:12px}
+.aviso .btn{margin-left:.8rem;background:#fff;color:#2d5072;border-color:#fff;min-height:2.2rem;padding:.2rem .8rem}
+.acoes .btn{white-space:nowrap}
+.msg{width:100%;border:1.5px solid var(--line);background:var(--cell);border-radius:8px;padding:.6rem;min-height:7rem;font:inherit;resize:vertical}
+.so-imprimir{display:none}
+@media print{
+  body>*:not(.so-imprimir){display:none!important}
+  html,body{background:#fff!important}
+  .so-imprimir{display:block;color:#000;background:#fff;font:11pt/1.35 var(--font)}
+  .so-imprimir h1{font:700 17pt var(--font);margin:0 0 4pt}
+  .so-imprimir .sub2{margin:0 0 10pt;font-size:10pt}
+  .so-imprimir .cols{column-count:2;column-gap:22pt}
+  .pm{break-inside:avoid;margin:0 0 11pt}
+  .pm h2{font:700 13pt var(--font-c);text-transform:uppercase;border-bottom:1.5pt solid #000;margin:0 0 4pt}
+  .pm ul{margin:0;padding-left:13pt}
+  .pm li{margin:0 0 2pt}
+  .pm .rs{margin:0;font-style:italic}
+  @page{margin:14mm}
+}
+
 @media (max-width:900px){.meses-capa{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media (max-width:700px){
   .meses-capa{grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -356,11 +410,12 @@ body.com-ed{padding-bottom:4.6rem}
       <hr class="fio">
       <div class="rotulo" id="cRotulo"></div>
     </div>
-    <button class="prox" id="proxCapa" type="button" hidden></button>
+    <div class="prox-grid" id="proxCapa" hidden></div>
     <nav class="meses-capa" id="mesesCapa" aria-label="Escolha o mês"></nav>
     <div class="acoes">
-      <button class="btn" id="btnSugerirCapa" type="button"><svg class="ic"><use href="#i-sugerir"/></svg>Sugerir evento</button>
-      <a class="btn zap" id="btnGrupo" href="#" target="_blank" rel="noopener" hidden><svg class="ic"><use href="#i-zap"/></svg>Grupo no WhatsApp</a>
+      <button class="btn" id="btnProxCapa" type="button"><svg class="ic"><use href="#i-agenda"/></svg>Próximos</button>
+      <button class="btn" id="btnSugerirCapa" type="button"><svg class="ic"><use href="#i-sugerir"/></svg>Sugerir</button>
+      <a class="btn zap" id="btnGrupo" href="#" target="_blank" rel="noopener" hidden><svg class="ic"><use href="#i-zap"/></svg>Grupo</a>
     </div>
     <div class="rodape"><span></span><button class="discreto" id="btnEditarCapa" type="button">Editar</button></div>
   </div>
@@ -381,13 +436,16 @@ body.com-ed{padding-bottom:4.6rem}
       <span class="esp"></span>
       <button class="nav" id="btnProx" type="button" aria-label="Próximo mês"><svg class="ic"><use href="#i-dir"/></svg></button>
     </div>
-    <button class="prox" id="proxMes" type="button" hidden></button>
+    <div class="prox-grid" id="proxMes" hidden></div>
     <div class="ctrl">
       <div class="seg" role="group" aria-label="Modo de exibição">
         <button type="button" id="modoLista" aria-pressed="false"><svg class="ic"><use href="#i-lista"/></svg>Lista</button>
         <button type="button" id="modoGrade" aria-pressed="false"><svg class="ic"><use href="#i-grade"/></svg>Grade</button>
       </div>
+      <button class="btn sec peq" id="btnProxMes" type="button"><svg class="ic"><use href="#i-agenda"/></svg>Próximos eventos</button>
+      <button class="sw" id="swParoq" type="button" role="switch" aria-checked="true" hidden><i></i><span>Mostrar eventos paroquiais</span></button>
     </div>
+    <div class="legenda" id="legenda" hidden><span><i style="background:var(--arq)"></i>Arquidiocesano</span><span><i style="background:color-mix(in srgb,var(--gold) 18%,var(--cell))"></i>Paroquial</span></div>
     <div id="blocoGrade">
       <div class="adefinir" id="adefinir" hidden></div>
       <div class="quadro"><div class="grade" id="grade"></div></div>
@@ -398,7 +456,7 @@ body.com-ed{padding-bottom:4.6rem}
     </div>
     <div id="blocoLista" class="itens" hidden></div>
   </section>
-  <div class="rodape" style="margin-top:28px;color:var(--soft)"><span></span><button class="discreto" id="btnEditarMes" type="button">Editar</button></div>
+  <div class="rodape" style="margin-top:28px;color:var(--soft)"><button class="discreto" id="btnSugerirMes" type="button">Sugerir evento</button><button class="discreto" id="btnEditarMes" type="button">Editar</button></div>
 </main>
 
 <div class="barra-ed" id="barraEd" hidden>
@@ -407,6 +465,8 @@ body.com-ed{padding-bottom:4.6rem}
   <button class="btn" id="btnSugs" type="button"><svg class="ic"><use href="#i-sugerir"/></svg>Sugestões <span class="badge" id="nSugs" hidden>0</span></button>
   <button class="btn sec" id="btnSair" type="button">Sair</button>
 </div>
+
+<div class="so-imprimir" id="imprimir"></div>
 
 <div class="aviso" id="aviso" role="status" aria-live="polite" hidden></div>
 
@@ -427,7 +487,7 @@ var TIPOS={reuniao:'Reunião e coordenação',formacao:'Formação',missa:'Missa
 var TEMAS=['claro','escuro','contraste'], TEMA_ROT={claro:'Claro',escuro:'Escuro',contraste:'Contraste'};
 
 var data={ano:2027,capa:{},eventos:[]}, mes=0, vista='capa', ctx=null, editando=false, sugestoes=[], sugsAbertas=0;
-var modo=null, previa={}, subindo=0, ultimoFoco=null, adiado=null;
+var mostrarPar=true, modo=null, previa={}, subindo=0, ultimoFoco=null, adiado=null;
 
 function $(s){return document.querySelector(s)}
 function h(tag,attrs){
@@ -455,8 +515,12 @@ function filtrar(lista){
 }
 function cmpTexto(a,b){return a.texto.localeCompare(b.texto,'pt')}
 function porData(a,b){return a.ini<b.ini?-1:a.ini>b.ini?1:cmpTexto(a,b)}
-function eventosDoDia(s){return data.eventos.filter(function(e){return e.ini&&e.ini<=s&&fim(e)>=s}).sort(cmpTexto)}
-function semData(m){return data.eventos.filter(function(e){return !e.ini&&e.mes===m+1}).sort(cmpTexto)}
+function ehPar(e){return e.origem==='paroquial'}
+function ativo(e){return e.status!=='cancelado'&&e.status!=='adiado'}
+function lista(){return data.eventos.filter(function(e){return mostrarPar||!ehPar(e)})}
+function hojeReal(){var d=new Date();return iso(d.getFullYear(),d.getMonth(),d.getDate())}
+function eventosDoDia(s){return lista().filter(function(e){return e.ini&&e.ini<=s&&fim(e)>=s}).sort(cmpTexto)}
+function semData(m){return lista().filter(function(e){return !e.ini&&e.mes===m+1}).sort(cmpTexto)}
 function rotulo(e){return !e.ini?'Data a definir':(e.fim&&e.fim!==e.ini?dm(e.ini)+' a '+dm(e.fim):dm(e.ini))}
 function detalheDe(e){return e.detalhe||e.texto}
 function achar(id){return data.eventos.filter(function(x){return x.id===id})[0]}
@@ -471,11 +535,13 @@ function horaTxt(e){return e.horario||(e.hora?e.hora:'')}
 function mesIdx(e){return e.ini?parseInt(e.ini.slice(5,7),10)-1:(e.mes||1)-1}
 
 var toastT=null;
-function aviso(txt,erro){
+function aviso(txt,erro,acao){
   var a=$('#aviso'); clearTimeout(toastT);
   if(!txt){a.hidden=true;return}
-  a.textContent=txt; a.className='aviso'+(erro?' erro':''); a.hidden=false;
-  toastT=setTimeout(function(){a.hidden=true},erro?9000:5000);
+  a.replaceChildren(document.createTextNode(txt));
+  if(acao)a.append(h('button',{class:'btn peq',type:'button',text:acao.rot,onclick:function(){a.hidden=true;acao.fn()}}));
+  a.className='aviso'+(erro?' erro':''); a.hidden=false;
+  toastT=setTimeout(function(){a.hidden=true},acao?10000:(erro?9000:5000));
 }
 function guardar(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 function ler(k){try{return localStorage.getItem(k)}catch(e){return null}}
@@ -483,16 +549,11 @@ function ler(k){try{return localStorage.getItem(k)}catch(e){return null}}
 /* ---------- tema e texto ---------- */
 function tema(){return document.documentElement.getAttribute('data-tema')||'claro'}
 function ts(){return parseInt(document.documentElement.getAttribute('data-ts')||'0',10)}
-function setTema(t){document.documentElement.setAttribute('data-tema',t);guardar('cal-tema',t);var m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='contraste'?'#00235a':t==='escuro'?'#7a5718':'#cb943f';desenharFerr()}
-function setTs(n){n=Math.max(0,Math.min(2,n));document.documentElement.setAttribute('data-ts',String(n));guardar('cal-ts',String(n));desenharFerr()}
+function setTema(t){document.documentElement.setAttribute('data-tema',t);guardar('cal-tema',t);var m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='contraste'?'#00235a':t==='escuro'?'#7a5718':'#cb943f';desenharFerr();if(ctx&&ctx.modo==='ajustes')desenharJ()}
+function setTs(n){n=Math.max(0,Math.min(2,n));document.documentElement.setAttribute('data-ts',String(n));guardar('cal-ts',String(n));desenharFerr();if(ctx&&ctx.modo==='ajustes')desenharJ()}
 function desenharFerr(){
   document.querySelectorAll('[data-ferr]').forEach(function(box){
-    box.replaceChildren(
-      h('button',{class:'fb',type:'button','aria-label':'Tema: '+TEMA_ROT[tema()]+'. Tocar para trocar',onclick:function(){setTema(TEMAS[(TEMAS.indexOf(tema())+1)%3])}},ic(tema()),h('span',{class:'lb',text:TEMA_ROT[tema()]})),
-      h('button',{class:'fb',type:'button','aria-label':'Diminuir texto',disabled:ts()===0,onclick:function(){setTs(ts()-1)}},'A−'),
-      h('button',{class:'fb',type:'button','aria-label':'Aumentar texto',disabled:ts()===2,onclick:function(){setTs(ts()+1)}},'A+'),
-      h('button',{class:'fb',type:'button','aria-label':'Mais opções',onclick:function(){abrirJ({modo:'ajustes'})}},ic('mais'))
-    );
+    box.replaceChildren(h('button',{class:'fb',type:'button','aria-label':'Opções: tema e tamanho do texto',onclick:function(){abrirJ({modo:'ajustes'})}},h('b',{text:'Aa'}),h('span',{class:'lb',text:'Opções'})));
   });
 }
 
@@ -514,10 +575,13 @@ function lerApi(){
 function guardarCache(){try{localStorage.setItem('cal-cache',JSON.stringify(data.eventos))}catch(e){}}
 
 /* ---------- próximo evento ---------- */
-function proximo(){
+function proximoDe(par){
   var hj=hojeStr();
-  var c=data.eventos.filter(function(e){return e.ini&&fim(e)>=hj}).sort(porData);
-  return c[0]||null;
+  return data.eventos.filter(function(e){return e.ini&&ativo(e)&&ehPar(e)===par&&fim(e)>=hj}).sort(porData)[0]||null;
+}
+function curto(e){
+  var d=new Date(e.ini+'T00:00:00Z');
+  return DIAS[d.getUTCDay()].slice(0,3)+'., '+dm(e.ini)+(e.fim&&e.fim!==e.ini?' a '+dm(e.fim):'');
 }
 function faltaTxt(e){
   var hj=hojeStr();
@@ -525,16 +589,15 @@ function faltaTxt(e){
   var d=diasEntre(hj,e.ini);
   return d===1?'é amanhã':'faltam '+d+' dias';
 }
-function desenharProx(btn){
-  var e=proximo();
-  if(!e){btn.hidden=true;return}
-  btn.hidden=false;
-  btn.replaceChildren(
-    h('span',{class:'ic-g'},ic(tipoDe(e))),
-    h('span',{class:'tx'},h('small',{text:'Próximo evento'}),h('strong',{text:e.texto}),h('span',{class:'q',text:rotuloLongo(e)})),
-    h('span',{class:'falta',text:faltaTxt(e)})
-  );
-  btn.onclick=function(){abrirJ({modo:'evento',id:e.id})};
+function desenharProx(box){
+  var cards=[];
+  [[proximoDe(false),'arq','Próximo arquidiocesano'],[proximoDe(true),'par','Próximo paroquial']].forEach(function(x){
+    var e=x[0]; if(!e)return;
+    cards.push(h('button',{class:'pc '+x[1],type:'button',onclick:function(){abrirJ({modo:'evento',id:e.id})}},
+      h('small',null,ic(tipoDe(e)),x[2]),h('strong',{text:e.texto}),h('span',{class:'q',text:curto(e)}),h('span',{class:'f',text:faltaTxt(e)})));
+  });
+  box.hidden=!cards.length; box.className='prox-grid'+(cards.length===1?' um':'');
+  box.replaceChildren.apply(box,cards);
 }
 function rotuloLongo(e){
   if(!e.ini)return 'Dia a definir em '+MESES[(e.mes||1)-1].toLowerCase();
@@ -571,7 +634,7 @@ function setModo(m){modo=m;guardar('cal-modo',m);renderMes()}
 /* ---------- mês ---------- */
 function renderAbas(){
   var n=$('#abas'); n.replaceChildren();
-  MESES.forEach(function(m,i){n.append(h('button',{class:'aba',type:'button','aria-current':i===mes?'true':'false',text:m.slice(0,3),title:m,onclick:function(){ir(SLUGS[i])}}))});
+  MESES.forEach(function(m,i){n.append(h('button',{class:'aba',type:'button','aria-current':i===mes?'true':'false',text:i===mes?m:m.slice(0,3),title:m,onclick:function(){ir(SLUGS[i])}}))});
   var a=n.querySelector('[aria-current="true"]'); if(a&&a.scrollIntoView){try{a.scrollIntoView({inline:'center',block:'nearest'})}catch(e){}}
 }
 function renderMes(){
@@ -580,6 +643,8 @@ function renderMes(){
   $('#btnAnt').disabled=mes===0; $('#btnProx').disabled=mes===11;
   $('#modoLista').setAttribute('aria-pressed',String(m==='lista')); $('#modoGrade').setAttribute('aria-pressed',String(m==='grade'));
   $('#blocoGrade').hidden=m!=='grade'; $('#blocoLista').hidden=m!=='lista';
+  var temPar=data.eventos.some(ehPar);
+  $('#swParoq').hidden=!temPar; $('#legenda').hidden=!temPar; $('#swParoq').setAttribute('aria-checked',String(mostrarPar));
   desenharProx($('#proxMes'));
   if(m==='grade')renderGrade(); else renderLista();
 }
@@ -605,7 +670,7 @@ function renderGrade(){
     var evs=fora?[]:eventosDoDia(s);
     var tem=evs.length>0, clic=!fora&&(tem||editando);
     var fer=!fora&&(dow===0||evs.some(function(e){return e.fer}));
-    var cls='dia'+(fora?' fora':'')+(fer?' fer':'')+(tem?' tem':'')+(clic?' clic':'')+(s===hj?' hoje':'');
+    var cls='dia'+(fora?' fora':'')+(fer?' fer':'')+(tem?' tem'+(evs.some(function(e){return !ehPar(e)})?' arq':' par'):'')+(clic?' clic':'')+(s===hj?' hoje':'');
     var rotAria=fora?null:(d+' de '+MESES[mm].toLowerCase()+(tem?': '+evs.map(function(e){return e.texto}).join(', '):''));
     var icones=null;
     if(tem){
@@ -618,14 +683,23 @@ function renderGrade(){
   }
   var box=$('#notas'); box.replaceChildren();
   var ini=iso(ano,mes,1), fimM=iso(ano,mes,total);
-  var datados=data.eventos.filter(function(e){return e.ini&&e.ini<=fimM&&fim(e)>=ini}).sort(porData);
+  var datados=lista().filter(function(e){return e.ini&&e.ini<=fimM&&fim(e)>=ini}).sort(porData);
   function nota(e){
-    return h('p',{class:'nota'+(e.confirmar?' conf':''),role:'button',tabindex:'0','data-id':e.id},ic(tipoDe(e)),
-      h('span',null,h('b',{text:rotulo(e)}),' - '+detalheDe(e)+(e.horario?', '+e.horario:'')+(e.confirmar?' (a confirmar)':'')+';'));
+    return h('p',{class:'nota'+(e.confirmar?' conf':'')+(!ativo(e)?' tachado':''),role:'button',tabindex:'0','data-id':e.id},ic(tipoDe(e)),
+      h('span',null,h('b',{text:rotulo(e)}),' - '+detalheDe(e)+(e.horario?', '+e.horario:'')+(!ativo(e)?' ('+e.status+')':'')+(e.confirmar?' (a confirmar)':'')+';'));
   }
   if(!datados.length&&!sd.length)box.append(h('p',{class:'vazio',text:editando?'Nenhum evento neste mês. Toque em um dia para adicionar.':'Nenhum evento neste mês.'}));
   datados.forEach(function(e){box.append(nota(e))});
   if(sd.length){box.append(h('p',{class:'sub',text:'Dia ainda não definido'})); sd.forEach(function(e){box.append(nota(e))})}
+}
+function ehNovo(e){var hj=hojeStr();return !!e.alt&&e.alt<=hj&&diasEntre(e.alt,hj)<=7}
+function selos(e,cartaz){
+  var o=[];
+  if(e.status==='cancelado'||e.status==='adiado')o.push(h('span',{class:'selo cancel',text:e.status}));
+  if(e.confirmar)o.push(h('span',{class:'selo',text:'a confirmar'}));
+  if(ehNovo(e))o.push(h('span',{class:'selo novo',text:'novo'}));
+  if(cartaz&&e.imagens&&e.imagens.length)o.push(h('span',{class:'selo cart',text:'cartaz'}));
+  return o;
 }
 function itemLista(e){
   var sem=!e.ini, fer=e.fer;
@@ -636,11 +710,9 @@ function itemLista(e){
   var meta=[];
   if(e.horario)meta.push(h('span',null,ic('relogio'),e.horario)); else if(e.hora)meta.push(h('span',null,ic('relogio'),e.hora));
   if(e.local)meta.push(h('span',null,ic('local'),e.local));
-  var extra=[];
-  if(e.confirmar)extra.push(h('span',{class:'selo',text:'a confirmar'}));
-  if(e.imagens&&e.imagens.length)extra.push(h('span',{class:'selo cart'},'cartaz'));
-  return h('button',{class:'item',type:'button','data-id':e.id},dt,
-    h('span',{class:'co'},h('h4',null,ic(tipoDe(e)),h('span',{text:e.texto})),
+  var extra=selos(e,true);
+  return h('button',{class:'item '+(ehPar(e)?'par':'arq'),type:'button','data-id':e.id},dt,
+    h('span',{class:'co'},h('h4',{class:!ativo(e)?'tachado':null},ic(tipoDe(e)),h('span',{text:e.texto})),
       meta.length?h('span',{class:'meta'},meta):null,
       extra.length?h('span',{class:'meta'},extra):null));
 }
@@ -648,7 +720,7 @@ function renderLista(){
   var box=$('#blocoLista'); box.replaceChildren();
   var ano=data.ano, total=new Date(Date.UTC(ano,mes+1,0)).getUTCDate();
   var ini=iso(ano,mes,1), fimM=iso(ano,mes,total);
-  var ds=data.eventos.filter(function(e){return e.ini&&e.ini<=fimM&&fim(e)>=ini}).sort(porData);
+  var ds=lista().filter(function(e){return e.ini&&e.ini<=fimM&&fim(e)>=ini}).sort(porData);
   var sd=semData(mes);
   if(!ds.length&&!sd.length)box.append(h('p',{class:'vazio',text:'Nenhum evento neste mês.'}));
   ds.forEach(function(e){box.append(itemLista(e))});
@@ -691,6 +763,8 @@ function desenharJ(){
     case 'sugerir': return jSugerir(j);
     case 'sugestoes': return jSugestoes(j);
     case 'imagem': return jImagens(j,ctx.ids,ctx.texto||'Cartaz',null);
+    case 'proximos': return jProximos(j);
+    case 'avisar': return jAvisar(j);
   }
 }
 
@@ -699,16 +773,17 @@ function jDia(j){
   var evs=ctx.ids.map(achar).filter(Boolean);
   j.append(cab(dataLonga(ctx.dia)),h('div',{class:'corpo'},
     h('div',{class:'cartoes'},evs.map(function(e){
-      return h('button',{class:'item',type:'button',onclick:function(){abrirJ({modo:'evento',id:e.id,voltarDia:ctx.dia,ids:ctx.ids})}},
+      return h('button',{class:'item '+(ehPar(e)?'par':'arq'),type:'button',onclick:function(){abrirJ({modo:'evento',id:e.id,voltarDia:ctx.dia,ids:ctx.ids})}},
         h('span',{class:'co'},h('h4',null,ic(tipoDe(e)),h('span',{text:e.texto})),
           (e.horario||e.hora||e.local)?h('span',{class:'meta'},e.horario||e.hora?h('span',null,ic('relogio'),e.horario||e.hora):null,e.local?h('span',null,ic('local'),e.local):null):null,
-          h('span',{class:'meta'},e.confirmar?h('span',{class:'selo',text:'a confirmar'}):null,e.imagens&&e.imagens.length?h('span',{class:'selo cart',text:'cartaz'}):null)));
+          h('span',{class:'meta'},selos(e,true))));
     })),
     editando?h('div',{class:'botoes'},h('button',{class:'btn',type:'button',onclick:function(){abrirJ({modo:'form',ev:{id:'',texto:'',tipo:'reuniao',ini:ctx.dia},novo:true})}},ic('mais2'),'Novo evento neste dia')):null));
 }
 function voltarFn(){
   var c=ctx;
   if(c.voltarDia)return function(){abrirJ({modo:'dia',dia:c.voltarDia,ids:c.ids})};
+  if(c.voltarProx)return function(){abrirJ({modo:'proximos'})};
   return null;
 }
 function jEvento(j){
@@ -717,13 +792,15 @@ function jEvento(j){
   if(e.imagens&&e.imagens.length){return jImagens(j,e.imagens,e.texto,e,vf)}
   var info=[];
   function li(ico,rot,val){if(val){info.push(h('dt',null,ic(ico),rot));info.push(h('dd',{text:val}))}}
-  li('relogio','Horário',e.horario); li('local','Local',e.local); li('pessoas','Quem é convidado',e.convidados);
-  var quando=rotuloLongo(e);
-  j.append(cab(e.texto,vf||fecharJ),h('div',{class:'corpo'},
-    h('article',{class:'evt'},
-      h('h4',null,ic(tipoDe(e)),h('span',{text:detalheDe(e)})),
-      h('p',{class:'quando'},quando,e.confirmar?' · ':null,e.confirmar?h('span',{class:'selo',text:'a confirmar'}):null),
-      info.length?h('dl',{class:'info'},info):h('p',{class:'vazio',text:'Horário, local e convidados ainda não foram informados.'})),
+  li('relogio','Horário',e.horario||e.hora); li('local','Local',e.local); li('pessoas','Quem é convidado',e.convidados);
+  var ss=selos(e,false), temDesc=e.detalhe&&e.detalhe!==e.texto;
+  j.append(cab(TIPOS[tipoDe(e)],vf||fecharJ),h('div',{class:'corpo'},
+    h('article',{class:'evt grande'},
+      h('h4',{class:!ativo(e)?'tachado':null},ic(tipoDe(e)),h('span',{text:e.texto})),
+      h('p',{class:'quando'},rotuloLongo(e)),
+      ss.length?h('div',{class:'meta'},ss):null,
+      info.length?h('dl',{class:'info'},info):h('p',{class:'vazio',text:'Horário, local e convidados ainda não foram informados.'}),
+      temDesc?h('p',{class:'desc',text:e.detalhe}):null),
     acoesEvento(e,false)));
 }
 function acoesEvento(e,claro){
@@ -845,11 +922,21 @@ window.addEventListener('beforeinstallprompt',function(ev){ev.preventDefault();i
 function standalone(){return window.matchMedia&&matchMedia('(display-mode: standalone)').matches||navigator.standalone===true}
 function ehIos(){return /iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)}
 function jAjustes(j){
+  var t=tema();
+  var segTema=h('div',{class:'seg',role:'group','aria-label':'Tema'},TEMAS.map(function(k){
+    return h('button',{type:'button','aria-pressed':String(t===k),onclick:function(){setTema(k)}},ic(k),TEMA_ROT[k]);
+  }));
+  var tam=h('div',{class:'tam'},
+    h('button',{class:'fb',type:'button','aria-label':'Diminuir texto',disabled:ts()===0,onclick:function(){setTs(ts()-1)}},'A−'),
+    h('span',{class:'dica',text:['Tamanho normal','Tamanho grande','Tamanho muito grande'][ts()]}),
+    h('button',{class:'fb',type:'button','aria-label':'Aumentar texto',disabled:ts()===2,onclick:function(){setTs(ts()+1)}},'A+'));
   var lista=h('div',{class:'opt'});
-  lista.append(h('button',{class:'btn',type:'button',onclick:function(){abrirJ({modo:'qr'})}},ic('qr'),'QR Code do calendário'));
+  lista.append(h('button',{class:'btn',type:'button',onclick:function(){abrirJ({modo:'proximos'})}},ic('agenda'),'Próximos eventos'));
+  lista.append(h('button',{class:'btn sec',type:'button',onclick:function(){abrirJ({modo:'sugerir'})}},ic('sugerir'),'Sugerir evento'));
+  lista.append(h('button',{class:'btn sec',type:'button',onclick:function(){abrirJ({modo:'qr'})}},ic('qr'),'QR Code do calendário'));
   lista.append(h('button',{class:'btn sec',type:'button',onclick:function(){abrirUrl('https://wa.me/?text='+encodeURIComponent('Calendário 2027 da Pastoral do Surdo de Brasília\n'+location.origin+location.pathname))}},ic('compartilhar'),'Enviar o calendário por WhatsApp'));
   if(CFG.grupoWhatsapp)lista.append(h('a',{class:'btn zap',href:CFG.grupoWhatsapp,target:'_blank',rel:'noopener'},ic('zap'),'Grupo da comunidade surda'));
-  lista.append(h('button',{class:'btn sec',type:'button',onclick:function(){abrirJ({modo:'sugerir'})}},ic('sugerir'),'Sugerir evento'));
+  lista.append(h('button',{class:'btn sec',type:'button',onclick:function(){fecharJ();imprimirAno()}},ic('baixar'),'Imprimir ou salvar em PDF'));
   if(!standalone()){
     var dica=h('div',{class:'dica',hidden:true});
     lista.append(h('button',{class:'btn sec',type:'button',onclick:function(){
@@ -858,7 +945,60 @@ function jAjustes(j){
       dica.textContent=ehIos()?'No iPhone: toque no botão Compartilhar do Safari e depois em "Adicionar à Tela de Início".':'Abra o menu do navegador (⋮) e toque em "Instalar app" ou "Adicionar à tela inicial".';
     }},ic('baixar'),'Instalar como app'),dica);
   }
-  j.append(cab('Mais opções'),h('div',{class:'corpo'},lista));
+  j.append(cab('Opções'),h('div',{class:'corpo'},
+    h('div',{class:'campo'},h('span',{class:'rot2',text:'Tema'}),segTema),
+    h('div',{class:'campo'},h('span',{class:'rot2',text:'Tamanho do texto'}),tam),lista));
+}
+function jProximos(j){
+  var hj=hojeStr(), mh=hj.slice(0,4)===String(data.ano)?parseInt(hj.slice(5,7),10)-1:(hj<data.ano+'-01-01'?0:12);
+  var ev=lista().filter(function(e){return e.ini&&fim(e)>=hj}).sort(porData);
+  var sd=lista().filter(function(e){return !e.ini&&(e.mes||1)-1>=mh}).sort(function(a,b){return (a.mes-b.mes)||cmpTexto(a,b)});
+  var corpo=h('div',{class:'corpo'});
+  if(!ev.length&&!sd.length)corpo.append(h('p',{class:'vazio',text:'Não há eventos pela frente.'}));
+  var cur=-1;
+  ev.forEach(function(e){var m=mesIdx(e); if(m!==cur){cur=m;corpo.append(h('p',{class:'sub',text:MESES[m]}))} corpo.append(itemLista(e))});
+  if(sd.length){corpo.append(h('p',{class:'sub',text:'Dia ainda não definido'}));sd.forEach(function(e){corpo.append(itemLista(e))})}
+  corpo.addEventListener('click',function(ev2){var b=ev2.target.closest('.item[data-id]'); if(b)abrirJ({modo:'evento',id:b.getAttribute('data-id'),voltarProx:true})});
+  j.append(cab('Próximos eventos'),corpo);
+}
+function imprimirAno(){
+  var box=$('#imprimir'); box.replaceChildren();
+  box.append(h('h1',{text:'Calendário '+data.ano+' – Pastoral do Surdo de Brasília'}),h('p',{class:'sub2',text:location.origin+location.pathname}));
+  var cols=h('div',{class:'cols'});
+  MESES.forEach(function(nm,m){
+    var total=new Date(Date.UTC(data.ano,m+1,0)).getUTCDate(), ini=iso(data.ano,m,1), fimM=iso(data.ano,m,total);
+    var evs=data.eventos.filter(function(e){return e.ini&&e.ini<=fimM&&fim(e)>=ini}).sort(porData).concat(data.eventos.filter(function(e){return !e.ini&&e.mes===m+1}).sort(cmpTexto));
+    var sec=h('section',{class:'pm'},h('h2',{text:nm}));
+    if(!evs.length)sec.append(h('p',{class:'rs',text:'Sem atividades.'}));
+    else sec.append(h('ul',null,evs.map(function(e){
+      var t=(e.ini?rotulo(e):'Dia a definir')+' – '+e.texto;
+      if(e.horario)t+=', '+e.horario; else if(e.hora)t+=', '+e.hora;
+      if(e.local)t+=' · '+e.local;
+      if(!ativo(e))t+=' ('+e.status+')';
+      if(e.confirmar)t+=' (a confirmar)';
+      return h('li',null,t);
+    })));
+    cols.append(sec);
+  });
+  box.append(cols);
+  setTimeout(function(){window.print()},60);
+}
+function jAvisar(j){
+  var s=ctx.s, ap=ctx.decisao==='aprovada';
+  var msg=ap?'Olá, '+s.nome+'! O evento "'+s.evento+'" que você sugeriu foi aprovado e já está no calendário da Pastoral do Surdo de Brasília: '+siteUrl(ctx.e)
+            :'Olá, '+s.nome+'! Recebemos a sua sugestão do evento "'+s.evento+'". Neste momento ela não será incluída no calendário da Pastoral do Surdo de Brasília. Obrigado por participar!';
+  var dg=String(s.contato||'').replace(/\D/g,''), tel=null;
+  if(dg.length===10||dg.length===11)tel='55'+dg; else if((dg.length===12||dg.length===13)&&dg.indexOf('55')===0)tel=dg;
+  var ta=h('textarea',{class:'msg',readonly:true}); ta.value=msg;
+  var btns=[];
+  if(tel)btns.push(h('button',{class:'btn zap',type:'button',onclick:function(){abrirUrl('https://wa.me/'+tel+'?text='+encodeURIComponent(msg))}},ic('zap'),'Avisar pelo WhatsApp'));
+  btns.push(h('button',{class:'btn sec',type:'button',onclick:function(){
+    var ok=function(){aviso('Mensagem copiada.')};
+    try{navigator.clipboard.writeText(msg).then(ok,function(){ta.select();document.execCommand('copy');ok()})}catch(x){ta.select();try{document.execCommand('copy');ok()}catch(y){}}
+  }},'Copiar mensagem'));
+  btns.push(h('button',{class:'btn sec',type:'button',onclick:fecharJ},'Agora não'));
+  j.append(cab(ap?'Sugestão aprovada':'Sugestão recusada'),h('div',{class:'corpo'},
+    h('p',{text:'Quer avisar '+s.nome+'? Contato: '+s.contato}),ta,h('div',{class:'linha-btns'},btns)));
 }
 var qrCarregado=null;
 function carregarQr(){
@@ -937,6 +1077,11 @@ function jForm(j){
   var det=h('textarea',{id:'f-detalhe',rows:'3',maxlength:'400',placeholder:'Ex.: Formação com a coordenação, com almoço partilhado'}); det.value=e.detalhe||'';
   var tipoSel=h('select',{id:'f-tipo'},Object.keys(TIPOS).map(function(k){var o=h('option',{value:k,text:TIPOS[k]});if(tipoDe(e)===k&&(e.tipo||ctx.novo))o.selected=true;return o}));
   if(!e.tipo&&!ctx.novo)tipoSel.value='data';
+  var origemSel=h('select',{id:'f-origem'},h('option',{value:'arquidiocesano',text:'Arquidiocesano'}),h('option',{value:'paroquial',text:'Paroquial'})); origemSel.value=ehPar(e)?'paroquial':'arquidiocesano';
+  var parInp=h('input',{id:'f-paroquia',type:'text',maxlength:'100',placeholder:'Nome da paróquia'}); parInp.value=e.paroquia||'';
+  var gPar=h('div',{class:'campo'},h('label',{class:'rot',for:'f-paroquia',text:'Paróquia'}),parInp); gPar.hidden=!ehPar(e);
+  origemSel.addEventListener('change',function(){gPar.hidden=origemSel.value!=='paroquial'});
+  var statusSel=h('select',{id:'f-status'},h('option',{value:'',text:'Normal'}),h('option',{value:'cancelado',text:'Cancelado'}),h('option',{value:'adiado',text:'Adiado'})); statusSel.value=e.status||'';
   var ini=h('input',{id:'f-ini',type:'date',min:ano+'-01-01',max:ano+'-12-31'}); ini.value=e.ini||'';
   var fm=h('input',{id:'f-fim',type:'date',min:ano+'-01-01',max:ano+'-12-31'}); fm.value=e.fim||'';
   var hora=h('input',{id:'f-hora',type:'time'}); hora.value=e.hora||'';
@@ -985,6 +1130,8 @@ function jForm(j){
     susp?h('div',{class:'sug'},h('p',{class:'pessoa',text:'Sugestão de '+susp.nome+' ('+susp.paroquia+'). Contato: '+susp.contato})):null,
     ct('f-texto','Nome do evento',e.texto,'60','Ex.: Formação'),
     h('div',{class:'campo'},h('label',{class:'rot',for:'f-tipo',text:'Tipo (define o ícone)'}),tipoSel),
+    h('div',{class:'campo'},h('label',{class:'rot',for:'f-origem',text:'Origem'}),origemSel),gPar,
+    h('div',{class:'campo'},h('label',{class:'rot',for:'f-status',text:'Situação'}),statusSel),
     h('div',{class:'campo'},h('label',{class:'rot',for:'f-detalhe',text:'Descrição completa (opcional)'}),det),
     h('label',{class:'marcar'},cSem,h('span',{text:'O dia ainda não está definido (só o mês)'})),
     gDatas,gMes,
@@ -1022,6 +1169,9 @@ function salvarEvento(btn,er){
     if(fm&&fm<ini)return falha('A data final não pode ser antes da data inicial.');
   }
   e.texto=t; e.tipo=$('#f-tipo').value;
+  if($('#f-origem').value==='paroquial'){e.origem='paroquial';var pn=$('#f-paroquia').value.trim();if(pn)e.paroquia=pn;else delete e.paroquia}else{delete e.origem;delete e.paroquia}
+  var st=$('#f-status').value; if(st)e.status=st; else delete e.status;
+  e.alt=hojeReal();
   var det=$('#f-detalhe').value.trim(); if(det)e.detalhe=det; else delete e.detalhe;
   var cartaz=$('#f-modo-c').checked;
   if(cartaz){
@@ -1049,7 +1199,8 @@ function salvarEvento(btn,er){
   }).then(function(){
     fecharJ();
     var m=mesIdx(e); if(vista==='mes'&&m!==mes){mes=m;try{history.replaceState(null,'','#'+SLUGS[mes])}catch(x){}}
-    renderTudo(); aviso('Evento salvo.');
+    renderTudo();
+    if(susp)abrirJ({modo:'avisar',s:susp,decisao:'aprovada',e:e}); else aviso('Evento salvo.');
   }).catch(function(x){
     btn.disabled=false; btn.textContent='Salvar evento';
     if(x&&x.message==='sem-api')falha('A edição ainda não foi configurada.'); else if(token())falha('Não foi possível salvar agora. Verifique a conexão e tente de novo.'); else falha('Sessão encerrada. Entre de novo.');
@@ -1057,10 +1208,16 @@ function salvarEvento(btn,er){
 }
 function excluirEvento(btn,er){
   if(!ctx.apagar){ctx.apagar=true;btn.textContent='Confirmar exclusão';btn.className='btn perigo';return}
-  var id=ctx.ev.id; btn.disabled=true;
+  var copia=ctx.ev, id=copia.id; btn.disabled=true;
   api('excluirEvento',{id:id}).then(function(r){
     if(!r||!r.ok)throw new Error('falha');
-    data.eventos=data.eventos.filter(function(x){return x.id!==id}); guardarCache(); fecharJ(); renderTudo(); aviso('Evento excluído.');
+    data.eventos=data.eventos.filter(function(x){return x.id!==id}); guardarCache(); fecharJ(); renderTudo();
+    aviso('Evento excluído.',false,{rot:'Desfazer',fn:function(){
+      api('salvarEvento',{evento:copia}).then(function(r2){
+        if(!r2||!r2.ok)throw 0;
+        data.eventos.push(copia); guardarCache(); renderTudo(); aviso('Evento restaurado.');
+      }).catch(function(){aviso('Não foi possível desfazer.',true)});
+    }});
   }).catch(function(){btn.disabled=false;er.textContent='Não foi possível excluir agora. Tente de novo.';er.hidden=false});
 }
 
@@ -1115,10 +1272,10 @@ function jSugestoes(j){
       s.cartaz?h('button',{class:'btn sec peq',type:'button',onclick:function(){abrirJ({modo:'imagem',ids:[s.cartaz],texto:'Cartaz sugerido'})}},ic('imagem'),'Ver cartaz'):null,
       h('div',{class:'linha-btns'},
         h('button',{class:'btn',type:'button',text:'Aprovar',onclick:function(){
-          abrirJ({modo:'form',novo:true,sugestao:s,imagens:s.cartaz?[s.cartaz]:[],ev:{id:'',texto:s.evento,tipo:'reuniao',ini:s.dia||undefined,hora:s.hora||undefined,local:s.local||undefined}});
+          abrirJ({modo:'form',novo:true,sugestao:s,imagens:s.cartaz?[s.cartaz]:[],ev:{id:'',texto:s.evento,tipo:'reuniao',origem:'paroquial',paroquia:s.paroquia,ini:s.dia||undefined,hora:s.hora||undefined,local:s.local||undefined}});
         }}),
         h('button',{class:'btn sec',type:'button',text:'Recusar',onclick:function(){
-          api('decidirSugestao',{id:s.id,decisao:'recusada'}).then(function(r){if(!r||!r.ok)throw 0;s.estado='recusada';renderBarraEd();desenharJ()}).catch(function(){aviso('Não foi possível recusar agora.',true)});
+          api('decidirSugestao',{id:s.id,decisao:'recusada'}).then(function(r){if(!r||!r.ok)throw 0;s.estado='recusada';renderBarraEd();abrirJ({modo:'avisar',s:s,decisao:'recusada'})}).catch(function(){aviso('Não foi possível recusar agora.',true)});
         }}))));
   });
   j.append(cab('Sugestões recebidas'),corpo);
@@ -1142,6 +1299,10 @@ function ligar(){
   $('#modoLista').addEventListener('click',function(){setModo('lista')});
   $('#modoGrade').addEventListener('click',function(){setModo('grade')});
   $('#btnSugerirCapa').addEventListener('click',function(){abrirJ({modo:'sugerir'})});
+  $('#btnSugerirMes').addEventListener('click',function(){abrirJ({modo:'sugerir'})});
+  $('#btnProxCapa').addEventListener('click',function(){abrirJ({modo:'proximos'})});
+  $('#btnProxMes').addEventListener('click',function(){abrirJ({modo:'proximos'})});
+  $('#swParoq').addEventListener('click',function(){mostrarPar=!mostrarPar;guardar('cal-par',mostrarPar?'1':'0');renderMes()});
   function pedirLogin(){abrirJ({modo:'login'})}
   $('#btnEditarCapa').addEventListener('click',pedirLogin);
   $('#btnEditarMes').addEventListener('click',pedirLogin);
@@ -1171,6 +1332,7 @@ function ligar(){
 }
 
 function iniciar(){
+  mostrarPar=ler('cal-par')!=='0';
   ligar(); desenharFerr();
   lerSnapshot().then(function(d){
     data=d; data.eventos=filtrar(data.eventos);
