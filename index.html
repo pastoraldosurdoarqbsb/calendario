@@ -289,15 +289,17 @@ body.com-ed{padding-bottom:4.6rem}
 
 
 /* origem do evento, próximos, selos */
-:root{--arq:#d4e7f7;--arq-b:#5b9bd5}
-html[data-tema="escuro"]{--arq:#24384d;--arq-b:#6aa6d6}
-html[data-tema="contraste"]{--arq:#cfe4ff;--arq-b:#00235a}
+:root{--arq:#d4e7f7;--arq-b:#5b9bd5;--par:#ffd9a6;--par-b:#f0a02e}
+html[data-tema="escuro"]{--arq:#24384d;--arq-b:#6aa6d6;--par:#5e4020;--par-b:#e0a050}
+html[data-tema="contraste"]{--arq:#cfe4ff;--arq-b:#00235a;--par:#ffd08a;--par-b:#a85a00}
 .dia:not(.tem){background:color-mix(in srgb,var(--bg) 55%,var(--cell))}
 .dia:not(.tem) .n{opacity:.5}
 .dia.tem.arq{background:var(--arq)}
 .dia.tem.arq.clic:hover{background:color-mix(in srgb,var(--arq-b) 35%,var(--arq))}
 .item.arq{background:var(--arq)}
-.item.par{background:color-mix(in srgb,var(--gold) 18%,var(--card))}
+.item.par{background:var(--par);display:flex;grid-template-columns:none;gap:0}
+.dia.tem.par{background:var(--par)}
+.dia.tem.par.clic:hover{background:color-mix(in srgb,var(--par-b) 35%,var(--par))}
 .item.arq:hover,.item.par:hover{filter:brightness(.96)}
 .legenda{display:flex;gap:16px;flex-wrap:wrap;font-size:.85rem;color:var(--soft);margin:-2px 0 12px}
 .legenda i{display:inline-block;width:1.05rem;height:1.05rem;border-radius:4px;border:1px solid var(--line);vertical-align:-.2em;margin-right:.4em}
@@ -307,7 +309,7 @@ html[data-tema="contraste"]{--arq:#cfe4ff;--arq-b:#00235a}
 .pc{text-align:left;border:1.5px solid var(--line);border-left-width:7px;border-radius:12px;background:var(--card);color:var(--ink);padding:.5rem .7rem;display:flex;flex-direction:column;gap:.12rem;min-width:0}
 .pc:hover{background:var(--cell)}
 .pc.arq{border-left-color:var(--arq-b)}
-.pc.par{border-left-color:var(--gold)}
+.pc.par{border-left-color:var(--par-b)}
 .pc small{font:600 .64rem var(--font);letter-spacing:.07em;text-transform:uppercase;color:var(--soft);display:flex;gap:.4em;align-items:center}
 .pc strong{font:700 .98rem/1.2 var(--font);color:var(--title);overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .pc .q{font-size:.8rem}
@@ -341,6 +343,74 @@ html[data-tema="contraste"]{--arq:#cfe4ff;--arq-b:#00235a}
   @page{margin:14mm}
 }
 
+
+
+/* marca d'água da Pastoral nas páginas de mês */
+.quadro,.itens{position:relative}
+.quadro::before,.itens::before{content:"";position:absolute;inset:4%;z-index:0;pointer-events:none;
+  background:var(--gold);opacity:.17;-webkit-mask:url(img/logo-psarq-branca.svg) center/contain no-repeat;mask:url(img/logo-psarq-branca.svg) center/contain no-repeat}
+.quadro>*,.itens>*{position:relative;z-index:1}
+.quadro{background:transparent}
+.dia:not(.tem){background:color-mix(in srgb,var(--bg) 40%,transparent)}
+.dia.fora{background:transparent}
+.grade{background:transparent;gap:0}
+.dia{box-shadow:inset 0 0 0 .5px var(--line)}
+.dow{box-shadow:inset 0 0 0 .5px color-mix(in srgb,#fff 35%,var(--gold))}
+/* ---- v5: cabeçalho, mês, desktop ---- */
+#vistaMes .barra{flex-wrap:wrap}
+#vistaMes .abas{order:3;flex:1 0 100%;margin:0}
+#vistaMes .barra .ferr{order:2}
+.barra .esq{display:flex;align-items:center;gap:8px}
+.seg button{padding:.4rem .8rem}
+.mes-corpo{display:flex;flex-direction:column;gap:10px}
+.col-e,.col-d{display:contents}
+.col-e>.legenda{order:1;margin:0}
+.col-d{display:contents}
+#blocoGrade{order:2}.col-d>#blocoLista{order:2}
+#blocoNotas{order:3}
+.acoes-mes{order:4;display:flex;gap:10px}
+.acoes-mes .btn{flex:1 1 0;min-width:0;white-space:nowrap;padding:.5rem .6rem}
+#vistaMes .rodape{justify-content:center;margin-top:14px;color:var(--soft)}
+@media (max-width:700px){
+  .mes-head,#proxMes{display:none!important}
+  .adefinir{margin-bottom:8px;padding:6px 10px}
+  .dia{min-height:3.6rem;padding:4px}
+  .dow{padding:.5rem 0}
+  .abas{margin-bottom:4px}
+  .barra{margin-bottom:4px}
+  .detalhes{margin-top:0}
+}
+@media (min-width:901px){
+  #vistaMes:not([hidden]){display:flex;flex-direction:column;height:100dvh;min-height:0;padding-block:10px 6px;overflow:hidden}
+  .mes-corpo{display:grid;grid-template-columns:minmax(300px,360px) minmax(0,1fr);gap:18px;flex:1;min-height:0}
+  .col-e,.col-d{display:flex;flex-direction:column;gap:10px;min-height:0;min-width:0}
+  .col-e>.legenda,#blocoGrade,.col-d>#blocoLista,#blocoNotas,.acoes-mes{order:0}
+  .mes-head{margin:0}
+  .mes-head h2{font-size:2.6rem}
+  .mes-head .ano{font-size:1.3rem}
+  #proxMes{grid-template-columns:1fr;margin:0}
+  #proxMes .pc{padding:.4rem .7rem}
+  #blocoNotas{flex:1;min-height:0;display:flex}
+  #blocoNotas[hidden]{display:none}
+  .detalhes{margin:0;flex:1;min-height:0;display:flex;flex-direction:column}
+  .detalhes h3{padding:.5rem 8px;font-size:1rem}
+  .detalhes .lista{columns:1;padding:10px 14px;overflow-y:auto;flex:1;min-height:0}
+  .nota{font-size:.85rem;margin-bottom:5px}
+  #blocoGrade{flex:1;min-height:0;display:flex;flex-direction:column}
+  #blocoGrade[hidden]{display:none}
+  .adefinir{margin:0 0 8px;padding:6px 12px}
+  .quadro{flex:1;min-height:0;display:flex}
+  .grade{flex:1;grid-template-rows:auto repeat(var(--linhas,6),minmax(0,1fr));min-height:0}
+  .dow{padding:.5rem 4px}
+  .dia{min-height:0;padding:5px 8px;gap:3px;overflow:hidden}
+  .icones{font-size:1.25rem}
+  .col-d>#blocoLista{flex:1;min-height:0;overflow-y:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px;align-content:start}
+  #blocoLista[hidden]{display:none}
+  #vistaMes .barra{flex-wrap:nowrap;gap:12px;margin-bottom:8px}
+  #vistaMes .abas{order:0;flex:1 1 0;justify-content:center;padding-block:2px}
+  #vistaMes .barra .ferr{order:0}
+  #vistaMes .rodape{margin-top:2px}
+}
 @media (max-width:900px){.meses-capa{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media (max-width:700px){
   .meses-capa{grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -374,7 +444,7 @@ html[data-tema="contraste"]{--arq:#cfe4ff;--arq-b:#00235a}
 <symbol id="i-confraternizacao" viewBox="0 0 24 24"><path d="M12 20s-8-5-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15 12 20 12 20z"/></symbol>
 <symbol id="i-data" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/><path d="m9 15.5 2 2 4-4"/></symbol>
 <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
-<symbol id="i-esq" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+<symbol id="i-casa" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 9.5V20h5v-6h4v6h5V9.5"/></symbol><symbol id="i-esq" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
 <symbol id="i-dir" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
 <symbol id="i-claro" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
 <symbol id="i-escuro" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></symbol>
@@ -424,39 +494,47 @@ html[data-tema="contraste"]{--arq:#cfe4ff;--arq-b:#00235a}
 
 <main class="wrap" id="vistaMes" hidden>
   <div class="barra">
-    <button class="btn sec peq" id="btnInicio" type="button"><svg class="ic"><use href="#i-esq"/></svg>Início</button>
+    <div class="esq">
+      <button class="fb" id="btnInicio" type="button" aria-label="Início"><svg class="ic"><use href="#i-casa"/></svg></button>
+      <div class="seg" role="group" aria-label="Modo de exibição">
+        <button type="button" id="modoLista" aria-pressed="false" aria-label="Lista"><svg class="ic"><use href="#i-lista"/></svg></button>
+        <button type="button" id="modoGrade" aria-pressed="false" aria-label="Grade"><svg class="ic"><use href="#i-grade"/></svg></button>
+      </div>
+    </div>
+    <nav class="abas" id="abas" aria-label="Meses"></nav>
     <div class="ferr" data-ferr></div>
   </div>
-  <nav class="abas" id="abas" aria-label="Meses"></nav>
 
-  <section aria-labelledby="mesNome">
-    <div class="mes-head">
-      <button class="nav" id="btnAnt" type="button" aria-label="Mês anterior"><svg class="ic"><use href="#i-esq"/></svg></button>
-      <h2 id="mesNome">Janeiro</h2><div class="ano" id="anoNum">2027</div>
-      <span class="esp"></span>
-      <button class="nav" id="btnProx" type="button" aria-label="Próximo mês"><svg class="ic"><use href="#i-dir"/></svg></button>
-    </div>
-    <div class="prox-grid" id="proxMes" hidden></div>
-    <div class="ctrl">
-      <div class="seg" role="group" aria-label="Modo de exibição">
-        <button type="button" id="modoLista" aria-pressed="false"><svg class="ic"><use href="#i-lista"/></svg>Lista</button>
-        <button type="button" id="modoGrade" aria-pressed="false"><svg class="ic"><use href="#i-grade"/></svg>Grade</button>
+  <section class="mes-corpo" aria-labelledby="mesNome">
+    <div class="col-e">
+      <div class="mes-head">
+        <button class="nav" id="btnAnt" type="button" aria-label="Mês anterior"><svg class="ic"><use href="#i-esq"/></svg></button>
+        <h2 id="mesNome">Janeiro</h2><div class="ano" id="anoNum">2027</div>
+        <span class="esp"></span>
+        <button class="nav" id="btnProx" type="button" aria-label="Próximo mês"><svg class="ic"><use href="#i-dir"/></svg></button>
       </div>
-      <button class="btn sec peq" id="btnProxMes" type="button"><svg class="ic"><use href="#i-agenda"/></svg>Próximos eventos</button>
-      <button class="sw" id="swParoq" type="button" role="switch" aria-checked="true" hidden><i></i><span>Mostrar eventos paroquiais</span></button>
+      <div class="prox-grid" id="proxMes" hidden></div>
+      <div class="legenda" id="legenda" hidden><span><i style="background:var(--arq)"></i>Arquidiocesano</span><span><i style="background:var(--par)"></i>Paroquial</span></div>
+      <div class="acoes-mes">
+        <button class="btn sec" id="btnProxMes" type="button"><svg class="ic"><use href="#i-agenda"/></svg>Próximos eventos</button>
+        <button class="btn" id="btnSugerirMes" type="button"><svg class="ic"><use href="#i-sugerir"/></svg>Sugerir evento</button>
+      </div>
+      <div id="blocoNotas">
+        <section class="detalhes" aria-label="Anotações e detalhes do mês">
+          <h3>Anotações/Detalhes:</h3>
+          <div class="lista" id="notas"></div>
+        </section>
+      </div>
     </div>
-    <div class="legenda" id="legenda" hidden><span><i style="background:var(--arq)"></i>Arquidiocesano</span><span><i style="background:color-mix(in srgb,var(--gold) 18%,var(--cell))"></i>Paroquial</span></div>
-    <div id="blocoGrade">
-      <div class="adefinir" id="adefinir" hidden></div>
-      <div class="quadro"><div class="grade" id="grade"></div></div>
-      <section class="detalhes" aria-label="Anotações e detalhes do mês">
-        <h3>Anotações/Detalhes:</h3>
-        <div class="lista" id="notas"></div>
-      </section>
+    <div class="col-d">
+      <div id="blocoGrade">
+        <div class="adefinir" id="adefinir" hidden></div>
+        <div class="quadro"><div class="grade" id="grade"></div></div>
+      </div>
+      <div id="blocoLista" class="itens" hidden></div>
     </div>
-    <div id="blocoLista" class="itens" hidden></div>
   </section>
-  <div class="rodape" style="margin-top:28px;color:var(--soft)"><button class="discreto" id="btnSugerirMes" type="button">Sugerir evento</button><button class="discreto" id="btnEditarMes" type="button">Editar</button></div>
+  <div class="rodape"><button class="discreto" id="btnEditarMes" type="button">Editar</button></div>
 </main>
 
 <div class="barra-ed" id="barraEd" hidden>
@@ -642,9 +720,9 @@ function renderMes(){
   $('#mesNome').textContent=MESES[mes]; $('#anoNum').textContent=String(ano);
   $('#btnAnt').disabled=mes===0; $('#btnProx').disabled=mes===11;
   $('#modoLista').setAttribute('aria-pressed',String(m==='lista')); $('#modoGrade').setAttribute('aria-pressed',String(m==='grade'));
-  $('#blocoGrade').hidden=m!=='grade'; $('#blocoLista').hidden=m!=='lista';
+  $('#blocoGrade').hidden=m!=='grade'; $('#blocoNotas').hidden=m!=='grade'; $('#blocoLista').hidden=m!=='lista';
   var temPar=data.eventos.some(ehPar);
-  $('#swParoq').hidden=!temPar; $('#legenda').hidden=!temPar; $('#swParoq').setAttribute('aria-checked',String(mostrarPar));
+  $('#legenda').hidden=!temPar;
   desenharProx($('#proxMes'));
   if(m==='grade')renderGrade(); else renderLista();
 }
@@ -662,7 +740,7 @@ function renderGrade(){
   DIAS.forEach(function(d,i){g.append(h('div',{class:'dow'},h('span',{class:'lg',text:d.toUpperCase()}),h('span',{class:'sm',text:CURTOS[i]})))});
   var inicio=new Date(Date.UTC(ano,mes,1)).getUTCDay();
   var total=new Date(Date.UTC(ano,mes+1,0)).getUTCDate();
-  var linhas=Math.ceil((inicio+total)/7), hj=hojeStr();
+  var linhas=Math.ceil((inicio+total)/7), hj=hojeStr(); g.style.setProperty('--linhas',String(linhas));
   for(var i=0;i<linhas*7;i++){
     var dt=new Date(Date.UTC(ano,mes,1-inicio+i));
     var y=dt.getUTCFullYear(), mm=dt.getUTCMonth(), d=dt.getUTCDate();
@@ -1302,7 +1380,6 @@ function ligar(){
   $('#btnSugerirMes').addEventListener('click',function(){abrirJ({modo:'sugerir'})});
   $('#btnProxCapa').addEventListener('click',function(){abrirJ({modo:'proximos'})});
   $('#btnProxMes').addEventListener('click',function(){abrirJ({modo:'proximos'})});
-  $('#swParoq').addEventListener('click',function(){mostrarPar=!mostrarPar;guardar('cal-par',mostrarPar?'1':'0');renderMes()});
   function pedirLogin(){abrirJ({modo:'login'})}
   $('#btnEditarCapa').addEventListener('click',pedirLogin);
   $('#btnEditarMes').addEventListener('click',pedirLogin);
@@ -1332,7 +1409,7 @@ function ligar(){
 }
 
 function iniciar(){
-  mostrarPar=ler('cal-par')!=='0';
+  mostrarPar=true;
   ligar(); desenharFerr();
   lerSnapshot().then(function(d){
     data=d; data.eventos=filtrar(data.eventos);
